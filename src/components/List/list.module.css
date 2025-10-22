@@ -1,0 +1,58 @@
+.data{
+    color: red;
+}
+.text{
+    color: #fff;
+}
+.list{
+    text-decoration: none;
+    list-style: none;
+}
+.listitems{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.listitem{
+   display: flex;
+   flex-direction: row;
+   gap: 20px;
+   padding: 5px;
+   padding-right: 20px;
+   padding-top: 10px;
+   border-radius: 20px;
+    width: 380px;
+    text-align: left;
+    justify-content: space-between;
+    align-items: center;
+    
+    text-indent: 20px;
+    background: linear-gradient(90deg,#180391 0%,#bcbcfc 100%);
+
+}
+.buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.btn{
+    border-radius: 100%;
+    border: none;
+    background: transparent;
+    padding: 5px;
+    cursor: pointer;
+
+}
+.btn:hover{
+    box-shadow: 0 0 30px #000000;
+}
+.icon{
+    width: 20px;
+}
+.editInput{
+    text-indent: 20px;
+    /* border-bottom: none; */
+    padding: 2px;
+    width: 40px;
+    height: 20px;
+}

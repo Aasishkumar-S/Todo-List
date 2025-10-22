@@ -1,0 +1,39 @@
+.main{
+  
+    width: 500px;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+
+    
+}
+.list{
+    font-size: 30px;
+    color: red;
+}
+.add{
+    background-color: rgb(121, 17, 117);
+    color: #fff;
+    height: 38px;
+    font-size: 20px;
+    flex-grow: .5;
+    border-radius: 15px 15px 20px 0;
+    transition: .2s ease-in-out;
+
+}
+.add:hover{
+    background-color: rgb(230, 1, 222);;
+}
+input{
+    color: #fff;
+    background: none;
+    border-top: none;
+    border-left: none ;
+    border-right: none;
+    border-bottom: solid 1px #fff;
+    height: 30px;
+    flex-grow: 2;
+}
+input:focus{
+    outline: none;
+}

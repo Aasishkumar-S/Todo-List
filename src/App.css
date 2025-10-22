@@ -1,0 +1,23 @@
+.todo{
+    position: absolute;
+    top: 150px;
+    left: 365px;
+    width: 500px;
+    color: #fff;
+    background: rgba(255, 255, 255, .02);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 1rem;
+    box-shadow: 8px 8px 5px 3px rgba(0, 0, 0, .2);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  
+    
+}
+
+h1{
+    font-size: 47px;
+    font-style: italic;
+}
